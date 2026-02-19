@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | CyberSentinel</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="icon" href="/assets/favicon.ico" type="image/x-icon"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+</head>
+<body class="bg-gray-900 text-white font-sans min-h-screen flex flex-col">
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between px-6 py-4 bg-gray-800 shadow">
+    <div class="flex items-center gap-3">
+      <img src="/assets/logo.png" alt="CyberSentinel Logo" class="h-8 w-8">
+      <span class="font-bold text-lg tracking-wide text-blue-400">CyberSentinel</span>
+    </div>
+    <button id="logoutBtn" class="px-4 py-2 bg-gray-700 hover:bg-gray-800 rounded-lg">Logout</button>
+  </nav>
+  <main class="flex-1 py-10 px-4 max-w-4xl mx-auto">
+    <h2 class="text-2xl font-bold mb-4">Scan Summary</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-4 gap-5 mb-8">
+      <div class="card p-4 text-center">
+        <p class="text-xs text-gray-400">Critical</p>
+        <div id="cardCritical" class="text-2xl font-bold text-red-400">–</div>
+      </div>
+      <div class="card p-4 text-center">
+        <p class="text-xs text-gray-400">High</p>
+        <div id="cardHigh" class="text-2xl font-bold text-yellow-300">–</div>
+      </div>
+      <div class="card p-4 text-center">
+        <p class="text-xs text-gray-400">Medium</p>
+        <div id="cardMedium" class="text-2xl font-bold text-green-400">–</div>
+      </div>
+      <div class="card p-4 text-center">
+        <p class="text-xs text-gray-400">Low</p>
+        <div id="cardLow" class="text-2xl font-bold text-blue-400">–</div>
+      </div>
+    </div>
+    <div class="card p-5 mb-8">
+      <h3 class="text-lg font-bold mb-0.5 text-blue-300">Severity Breakdown</h3>
+      <canvas id="pieSeverityChart" width="340" height="190" class="bg-gray-900 rounded-xl mx-auto"></canvas>
+    </div>
+    <div class="card p-4 mb-8 responsive-table">
+      <h3 class="text-lg font-bold mb-2 text-purple-300">Vulnerability Table</h3>
+      <table class="w-full text-left border-separate [border-spacing:0.5rem]">
+        <thead>
+          <tr>
+            <th>CVE</th>
+            <th>Severity</th>
+            <th>Path</th>
+            <th>Short Desc</th>
+          </tr>
+        </thead>
+        <tbody id="scanVulnsTableBody">
+          <!-- JS: populate rows here -->
+        </tbody>
+      </table>
+      <div class="flex justify-end mt-5">
+        <a id="viewReportBtn" href="/report.html" class="btn-accent font-semibold px-6 py-2">View Report</a>
+      </div>
+    </div>
+  </main>
+  <footer class="bg-gray-800 py-5 mt-auto text-center text-gray-400 text-sm">
+    © 2025 CyberSentinel | Secure Your Future
+  </footer>
+  <script src="/js/app.js"></script>
+</body>
+</html>

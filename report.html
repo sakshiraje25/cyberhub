@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scan Report | CyberSentinel</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="icon" href="/assets/favicon.ico" type="image/x-icon"/>
+</head>
+<body class="bg-gray-900 text-white font-sans min-h-screen flex flex-col">
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between px-6 py-4 bg-gray-800 shadow">
+    <div class="flex items-center gap-3">
+      <img src="/assets/logo.png" alt="CyberSentinel Logo" class="h-8 w-8">
+      <span class="font-bold text-lg tracking-wide text-blue-400">CyberSentinel</span>
+    </div>
+    <button id="logoutBtn" class="px-4 py-2 bg-gray-700 hover:bg-gray-800 rounded-lg">Logout</button>
+  </nav>
+  <main class="flex-1 py-10 px-4 max-w-6xl mx-auto">
+    <h2 class="text-2xl font-bold mb-6">Scan Report Details</h2>
+    <div class="card p-4 mb-8 responsive-table overflow-x-auto">
+      <table class="w-full text-left border-separate [border-spacing:0.5rem]">
+        <thead>
+          <tr>
+            <th>CVE</th>
+            <th>Severity</th>
+            <th>Path</th>
+            <th>Description</th>
+            <th>Recommendation</th>
+          </tr>
+        </thead>
+        <tbody id="reportVulnsTableBody">
+          <!-- JS: populate rows here -->
+        </tbody>
+      </table>
+    </div>
+    <div class="flex justify-end mt-5">
+      <button id="exportPdfBtn" class="bg-gray-700 text-gray-400 cursor-not-allowed rounded-lg px-7 py-2" disabled>Export PDF</button>
+    </div>
+  </main>
+  <footer class="bg-gray-800 py-5 mt-auto text-center text-gray-400 text-sm">
+    © 2025 CyberSentinel | Secure Your Future
+  </footer>
+  <script src="/js/app.js"></script>
+</body>
+</html>

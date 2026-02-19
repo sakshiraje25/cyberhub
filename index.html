@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberSentinel – Vulnerability Scanner</title>
+  <!-- Tailwind CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="icon" href="/assets/favicon.ico" type="image/x-icon"/>
+</head>
+<body class="bg-gray-900 text-white font-sans min-h-screen flex flex-col">
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between px-6 py-4 bg-gray-800 shadow">
+    <div class="flex items-center gap-3">
+      <img src="/assets/logo.png" alt="CyberSentinel Logo" class="h-8 w-8">
+      <span class="font-bold text-lg tracking-wide text-blue-400">CyberSentinel</span>
+    </div>
+    <div class="flex gap-4">
+      <a href="/login.html" class="hover:text-blue-400 transition">Login</a>
+      <a href="/signup.html" class="hover:text-blue-400 transition">Sign Up</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <main class="flex-1 flex flex-col justify-center items-center text-center py-16 px-4">
+    <h1 class="text-4xl sm:text-5xl font-extrabold mb-6 text-blue-400">CyberSentinel</h1>
+    <h2 class="text-xl sm:text-2xl mb-4">AI-based Vulnerability Scanner</h2>
+    <p class="max-w-2xl mx-auto mb-10 text-gray-300">Automate security scans, map CVEs, and generate detailed reports in seconds. Fast, smart, and secure.</p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+      <a href="/login.html" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg shadow text-lg font-semibold">Login</a>
+      <a href="/signup.html" class="px-6 py-3 bg-purple-600 hover:bg-purple-700 rounded-lg shadow text-lg font-semibold">Sign Up</a>
+      <a href="/scan.html" class="px-6 py-3 bg-gray-700 hover:bg-gray-800 rounded-lg shadow text-lg font-semibold">Start Scan (Guest)</a>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-4xl mx-auto mt-6">
+      <div class="bg-gray-800 rounded-lg p-6 shadow-lg">
+        <h3 class="text-xl font-bold text-blue-400 mb-2">Automated Scans</h3>
+        <p class="text-gray-300">Run vulnerability assessments with AI-driven precision. No setup required.</p>
+      </div>
+      <div class="bg-gray-800 rounded-lg p-6 shadow-lg">
+        <h3 class="text-xl font-bold text-purple-400 mb-2">CVE Mapping</h3>
+        <p class="text-gray-300">See instant mapping against latest CVEs and critical risks by severity.</p>
+      </div>
+      <div class="bg-gray-800 rounded-lg p-6 shadow-lg">
+        <h3 class="text-xl font-bold text-green-400 mb-2">Report Generation</h3>
+        <p class="text-gray-300">Get beautiful, actionable reports for teams and compliance (PDF export available for premium).</p>
+      </div>
+    </div>
+  </main>
+  <!-- Footer -->
+  <footer class="bg-gray-800 py-5 mt-auto text-center text-gray-400 text-sm">
+    © 2025 CyberSentinel | Secure Your Future
+  </footer>
+  <script src="/js/app.js"></script>
+</body>
+</html>

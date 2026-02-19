@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Dashboard | CyberSentinel</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="icon" href="/assets/favicon.ico" type="image/x-icon"/>
+</head>
+<body class="bg-gray-900 text-white font-sans min-h-screen flex flex-col">
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between px-6 py-4 bg-gray-800 shadow">
+    <div class="flex items-center gap-3">
+      <img src="/assets/logo.png" alt="CyberSentinel Logo" class="h-8 w-8">
+      <span class="font-bold text-lg tracking-wide text-blue-400">CyberSentinel</span>
+    </div>
+    <button id="logoutBtn" class="px-4 py-2 bg-gray-700 hover:bg-gray-800 rounded-lg">Logout</button>
+  </nav>
+  <main class="flex-1 py-10 px-4 max-w-5xl mx-auto">
+    <h2 class="text-2xl font-bold mb-6">Welcome, <span id="userName">[username]</span> 👋</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 mb-8">
+      <div class="card p-6 text-center">
+        <p class="text-sm text-gray-400">Your Scans</p>
+        <div id="dashboardScanTotal" class="text-3xl font-semibold text-blue-400">–</div>
+      </div>
+      <div class="card p-6 text-center">
+        <p class="text-sm text-gray-400">Pending</p>
+        <div id="dashboardScanPending" class="text-3xl font-semibold text-purple-400">–</div>
+      </div>
+      <div class="card p-6 text-center">
+        <p class="text-sm text-gray-400">Critical Issues</p>
+        <div id="dashboardCriticalIssues" class="text-3xl font-semibold text-red-400">–</div>
+      </div>
+    </div>
+    <div class="mb-6 flex gap-4 items-center">
+      <a href="/scan.html" class="btn-accent py-2 px-6 font-semibold">Start New Scan</a>
+    </div>
+    <div class="card p-4 responsive-table">
+      <h3 class="text-lg font-bold mb-2 text-blue-300">Recent Scans</h3>
+      <table class="w-full text-left border-separate [border-spacing:0.5rem]">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Target</th>
+            <th>Total</th>
+            <th>Critical</th>
+            <th>High</th>
+            <th>Status</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="recentScansTbody">
+          <!-- Populated by JS -->
+        </tbody>
+      </table>
+    </div>
+  </main>
+  <footer class="bg-gray-800 py-5 mt-auto text-center text-gray-400 text-sm">
+    © 2025 CyberSentinel | Secure Your Future
+  </footer>
+  <script src="/js/app.js"></script>
+</body>
+</html>
